@@ -5,6 +5,7 @@ Name: latex2html
 Version:	2026
 Release:	1
 License: GPLv2+
+Group: Publishing
 URL: https://github.com/latex2html/latex2html/releases
 # main latex2html source
 Source0: https://github.com/latex2html/latex2html/archive/v%{version}.tar.gz
@@ -20,8 +21,8 @@ Requires:       ghostscript >= 6.50
 Requires:       giftrans
 Requires:       netpbm
 Requires:       perl >= 5.004
-Requires:       tetex-latex >= 1.0.7
-Requires:       tetex-dvips >= 1.0.7
+Requires:       texlive-latex
+Requires:       texlive-dvips
 Requires:       texlive-latex-bin
 
 BuildRequires:	autoconf
@@ -30,8 +31,8 @@ BuildRequires:	libtool-base
 BuildRequires:	slibtool
 BuildRequires:	make
 BuildRequires: perl-interpreter >= 5.003, ghostscript >= 4.03, netpbm >= 9.21
-BuildRequires: tetex-dvips
-BuildRequires: tetex-latex
+BuildRequires: texlive-dvips
+BuildRequires: texlive-latex
 BuildRequires: texlive-latex-bin
 BuildArch: noarch
 
