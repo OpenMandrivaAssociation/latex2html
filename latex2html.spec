@@ -31,6 +31,7 @@ BuildRequires:	libtool-base
 BuildRequires:	slibtool
 BuildRequires:	make
 BuildRequires: perl-interpreter >= 5.003, ghostscript >= 4.03, netpbm >= 9.21
+BuildRequires: perl-Unicode-Collate
 BuildRequires: texlive-dvips
 BuildRequires: texlive-latex
 BuildRequires: texlive-latex-bin
